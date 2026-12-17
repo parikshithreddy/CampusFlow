@@ -16,15 +16,13 @@ CampusFlow is a desktop-based canteen management application built with Python, 
 - Python 3.9 or newer
 - Tkinter (usually included with standard Python installations)
 
-The application uses only Python standard-library modules; no `pip install` step is required.
+The application uses only Python standard-library modules; no pip install step is required.
 
 ## Run locally
 
-```bash
 python campusflow.py
-```
 
-The app creates `campusflow.db` in the working directory on first run and initializes its tables and default inventory.
+The app creates campusflow.db in the working directory on first run and initializes its tables and default inventory.
 
 ## Notes
 
